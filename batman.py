@@ -1,5 +1,7 @@
 from pathlib import Path
 
+import random
+
 
 BATMAN = r"""
 ⠀⠀⠀⠀⠀⠀⢀⣀⡠⠤⠤⠴⠶⠶⠶⠶⠦⠤⠤⢄⣀⡀⠀⠀⠀⠀⠀⠀⠀
@@ -69,8 +71,9 @@ def main():
 
     print(BATMAN)
 
+
     if quotes:
-        print("\n" + quotes[0])
+        print("\n" + random.choice(quotes))
     else:
         print("\nNo quotes found.")
 
